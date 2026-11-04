@@ -8,6 +8,7 @@
 dev.cajeta.unit.selftest.SelfTest
 dev.cajeta.unit.selftest.discovery.ExampleTest
 dev.cajeta.unit.selftest.doubles.Coin
+dev.cajeta.unit.selftest.PanicFixture
 dev.cajeta.unit.selftest.doubles.Gateway
 dev.cajeta.unit.selftest.doubles.MockGateway
 dev.cajeta.unit.selftest.inject.Greeter
